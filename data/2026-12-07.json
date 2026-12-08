@@ -21,7 +21,7 @@
 "session": "AMC",
 "call_et": "",
 "eps_est": "$4.88",
-"yr_ago_eps": "$4.58",
+"yr_ago_eps": "",
 "rev_est": "",
 "implied_move": "",
 "watch": "",
@@ -116,7 +116,7 @@
 "notes_raw": "",
 "notes_link": null,
 "market_cap_b": 33.7,
-"n_est": "N/A",
+"n_est": "1",
 "fiscal_q_end": "Oct/2026",
 "source": "calendar"
 },
