@@ -27,7 +27,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 292.6,
+"market_cap_b": 293.8,
 "n_est": "10",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -49,7 +49,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 190.3,
+"market_cap_b": 188.7,
 "n_est": "N/A",
 "fiscal_q_end": "Sep/2026",
 "source": "calendar"
@@ -59,7 +59,7 @@
 "day": "Tue",
 "date_md": "12-15",
 "row": 0,
-"priority": 3,
+"priority": 2,
 "ticker": "HEI",
 "company": "Heico Corporation",
 "session": "AMC",
@@ -71,7 +71,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 49.5,
+"market_cap_b": 50.9,
 "n_est": "6",
 "fiscal_q_end": "Oct/2026",
 "source": "calendar"
@@ -81,7 +81,7 @@
 "day": "Tue",
 "date_md": "12-15",
 "row": 0,
-"priority": 3,
+"priority": 2,
 "ticker": "HEI.A",
 "company": "Heico Corporation",
 "session": "AMC",
@@ -93,7 +93,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 49.5,
+"market_cap_b": 50.9,
 "n_est": "3",
 "fiscal_q_end": "Oct/2026",
 "source": "calendar"
@@ -115,7 +115,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 17.7,
+"market_cap_b": 18.2,
 "n_est": "4",
 "fiscal_q_end": "Oct/2026",
 "source": "calendar"
@@ -137,7 +137,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 23.8,
+"market_cap_b": 23.9,
 "n_est": "3",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -159,7 +159,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 18.0,
+"market_cap_b": 18.1,
 "n_est": "7",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -181,7 +181,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 18.0,
+"market_cap_b": 18.1,
 "n_est": "1",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -203,7 +203,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 804.0,
+"market_cap_b": 857.2,
 "n_est": "8",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -225,7 +225,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 161.0,
+"market_cap_b": 160.3,
 "n_est": "8",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -247,7 +247,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 87.5,
+"market_cap_b": 88.6,
 "n_est": "9",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -269,7 +269,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 50.6,
+"market_cap_b": 50.7,
 "n_est": "11",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -291,7 +291,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 17.1,
+"market_cap_b": 16.9,
 "n_est": "7",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -335,7 +335,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 11.1,
+"market_cap_b": 10.9,
 "n_est": "6",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -357,7 +357,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 39.1,
+"market_cap_b": 39.6,
 "n_est": "7",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
@@ -379,7 +379,7 @@
 "watch": "",
 "notes_raw": "",
 "notes_link": null,
-"market_cap_b": 26.4,
+"market_cap_b": 26.2,
 "n_est": "10",
 "fiscal_q_end": "Nov/2026",
 "source": "calendar"
