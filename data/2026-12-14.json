@@ -50,7 +50,7 @@
 "notes_raw": "",
 "notes_link": null,
 "market_cap_b": 190.3,
-"n_est": "3",
+"n_est": "N/A",
 "fiscal_q_end": "Sep/2026",
 "source": "calendar"
 },
@@ -284,7 +284,7 @@
 "company": "General Mills, Inc.",
 "session": "BMO",
 "call_et": "",
-"eps_est": "$0.96",
+"eps_est": "$0.95",
 "yr_ago_eps": "$1.10",
 "rev_est": "",
 "implied_move": "",
